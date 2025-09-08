@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Encryptor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Image Encryptor/Decryptor</h1>
+        <form method="POST" enctype="multipart/form-data">
+            <label for="file">Select Image:</label>
+            <input type="file" name="file" id="file" accept="image/*" required>
+            <label for="key">Encryption Key:</label>
+            <input type="text" name="key" id="key" placeholder="Enter key" required>
+            <div>
+                <input type="radio" id="encrypt" name="action" value="encrypt" checked>
+                <label for="encrypt">Encrypt</label>
+                <input type="radio" id="decrypt" name="action" value="decrypt">
+                <label for="decrypt">Decrypt</label>
+            </div>
+            <button type="submit">Process Image</button>
+        </form>
+    </div>
+</body>
+</html>
